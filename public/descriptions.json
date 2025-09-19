@@ -1,0 +1,81 @@
+{
+  "tharparkar.jpeg": {
+    "class": "Tharparkar",
+    "detail": [
+      "Origin: Thar Desert (Rajasthan)",
+      "Use: Dual-purpose (milk + draught)",
+      "Appearance: White/light grey with lyre-shaped horns",
+      "Milk Yield: 1800 to 2500 liters/lactation",
+      "Lifespan: 20 to 25 years",
+      "Other Traits: Good milkers and strong draught animals"
+    ]
+  },
+  "kankrej.jpeg": {
+    "class": "Kankrej",
+    "detail": [
+      "Origin: Gujarat & Rajasthan",
+      "Use: Dual-purpose",
+      "Appearance: Silver-grey or iron-grey, long lyre-shaped horns",
+      "Milk Yield: 1500 to 1800 liters/lactation",
+      "Lifespan: 20 to 25 years",
+      "Other Traits: Powerful draught animal, very hardy"
+    ]
+  },
+  "ongole.jpeg": {
+    "class": "Ongole",
+    "detail": [
+      "Origin: Andhra Pradesh",
+      "Use: Draught & breeding",
+      "Appearance: White/grey, muscular, large hump",
+      "Milk Yield: 1000 to 1500 liters/lactation",
+      "Lifespan: 18 to 22 years",
+      "Other Traits: Strong and internationally known for bull breeding"
+    ]
+  },
+  "haryana.jpeg": {
+    "class": "Haryana",
+    "detail": [
+      "Origin: Haryana",
+      "Use: Dual-purpose",
+      "Appearance: White or light grey, compact body",
+      "Milk Yield: 1000 to 1500 liters/lactation",
+      "Lifespan: 18 to 20 years",
+      "Other Traits: Hardy; widely used in agriculture in North India"
+    ]
+  },
+ 
+  "gir.jpeg": {
+    "class": "Gir Cow",
+    "detail": [
+      "Origin: Gujarat",
+      "Use: Dairy",
+      "Appearance: Red or speckled coat, long ears, dome-shaped forehead",
+      "Milk Yield: 2000 to 3000 liters/lactation",
+      "Lifespan: 20 to 25 years",
+      "Other Traits: Very heat and disease-resistant; calm temperament"
+    ]
+  },
+  "sahiwal.jpeg": {
+    "class": "Sahiwal",
+    "detail": [
+      "Origin: Punjab (India & Pakistan)",
+      "Use: Dairy",
+      "Appearance: Reddish-brown, drooping ears, loose skin",
+      "Milk Yield: 2500 to 3000 liters/lactation",
+      "Lifespan: 18 to 22 years",
+      "Other Traits: Best indigenous dairy breed; excellent in hot climates"
+    ]
+  },
+  "redsindhi.jpeg": {
+    "class": "Red Sindhi",
+    "detail": [
+      "Origin: Sindh (Pakistan)",
+      "Use: Dairy",
+      "Appearance: Deep reddish-brown, short horns",
+      "Milk Yield: 2000 to 2700 liters/lactation",
+      "Lifespan: 20 to 22 years",
+      "Other Traits: Popular in crossbreeding; heat-tolerant"
+    ]
+  }
+}
+

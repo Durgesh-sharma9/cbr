@@ -1,0 +1,14 @@
+{
+  "cow1.webp": {
+    "class": "Cow",
+    "detail": "It is a white and black cow and milk is 25 liters"
+  },
+  "cow2.webp": {
+    "class": "Cow",
+    "detail": "It is a brown cow, produces 20 liters of milk"
+  },
+  "buffalo1.webp": {
+    "class": "Buffalo",
+    "detail": "It is a strong black buffalo, milk is 30 liters"
+  }
+}
